@@ -4,7 +4,7 @@
 
 ## ⚠️ セキュリティ（最重要）
 
-このリポジトリは **public + GitHub Pages で公開予定**。
+このリポジトリは **public + GitHub Pages で公開中**。
 インターネット全公開・履歴永続・インデックス対象になる。
 
 ### 絶対にコミット禁止
@@ -34,7 +34,7 @@
   `gh` / `git` コマンドを実行すること
 
 ## リポジトリ構成
-- `takasa-app/` → GitHub: `fukumone/takasa-app`（iOSアプリ本体、private）
+- `../takasa-app/` → GitHub: `fukumone/takasa-app`（iOSアプリ本体、private）
 - `../docs/`   → **ローカルgitのみ**（GitHubには上げない。企画書・チケット・設計書）
 - `takasa-lp/` → GitHub: `fukuidinotech/takasa-lp`（このリポジトリ、**public**。GitHub Pages で公開中）
 
