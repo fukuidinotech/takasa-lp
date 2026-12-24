@@ -46,7 +46,8 @@
 takasa-lp/
 ├── index.html privacy.html terms.html company.html   ← en
 ├── ja/ zh-Hans/ zh-Hant/ ko/ es/ fr/                 ← 各4ページ（同じファイル名）
-├── site.css legal.css images/                        ← 全言語で共有（1つだけ置く）
+├── site.css legal.css                                ← 全言語で共有（1つだけ置く）
+├── images/                                           ← 直下はアイコンと日本語の画面、ほかの言語の画面は images/<言語>/（素材は takasa-app/fastlane/screenshots_raw/）
 ├── en/                                               ← 旧 URL の転送ページ。消さない
 ├── privacy-en.html terms-en.html company-en.html     ← 旧 URL の受け皿（直下の英語へ送る）。消さない
 └── tools/i18n.py                                     ← 共通部分の正本
