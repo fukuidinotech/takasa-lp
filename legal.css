@@ -4,7 +4,7 @@
     --deep-green: #2D4033;
     --text: #D4CBB3;
     --text-hero: #E8DFC7;
-    --text-secondary: #5A7560;
+    --text-secondary: #86A38D; /* アプリの #5A7560 は小さい文字だと明暗比 2.96。LP は 5.45 に上げる */
   }
   * { box-sizing: border-box; }
   body {
